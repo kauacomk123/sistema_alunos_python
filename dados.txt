@@ -1,0 +1,5 @@
+leandro;44;aluno em recuperação 
+kaua;21;aluno aprovado 
+leo;33;aluno em recuperação 
+vitor;22;aluno em recuperação 
+joao;47;aluno reprovado 
